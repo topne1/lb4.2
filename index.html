@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Галерея планет Сонячної системи, які можна розставити у власному порядку.">
+  <title>Планети - лабораторна робота №4</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <p class="logo">Планети</p>
+    </div>
+  </header>
+
+  <main>
+    <h1>Рейтинг планет Сонячної системи</h1>
+    <p class="lead">Розставте планети від улюбленої до найменш улюбленої. Клацніть фото, щоб вибрати його, і переміщуйте кнопками «Вгору» та «Вниз».</p>
+
+    <div class="layout">
+      <section aria-labelledby="gallery-title">
+        <h2 id="gallery-title">Галерея</h2>
+        <ol id="gallery" class="gallery"></ol>
+      </section>
+
+      <section class="panel" aria-labelledby="panel-title">
+        <h2 id="panel-title">Вибране фото</h2>
+        <p id="selected-name" class="selected-name" aria-live="polite"></p>
+
+        <div class="move-buttons">
+          <button type="button" id="up-button">Вгору</button>
+          <button type="button" id="down-button">Вниз</button>
+        </div>
+
+        <form id="settings-form" novalidate>
+          <label for="width-input">Ширина, px (50-800):</label>
+          <input type="number" id="width-input" min="50" max="800" step="1">
+
+          <label for="height-input">Висота, px (50-800):</label>
+          <input type="number" id="height-input" min="50" max="800" step="1">
+
+          <label for="border-input">Товщина рамки, px (0-50):</label>
+          <input type="number" id="border-input" min="0" max="50" step="1">
+
+          <label for="alt-input">Alt-текст:</label>
+          <input type="text" id="alt-input">
+
+          <p id="settings-error" class="error" role="alert"></p>
+          <button type="submit">Застосувати</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Лабораторна робота №4. 2026.</p>
+  </footer>
+</body>
+</html>
